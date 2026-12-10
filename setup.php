@@ -27,7 +27,7 @@
  * --------------------------------------------------------------------------
  */
 
-define('PLUGIN_ACTIVITY_VERSION', '3.3.0');
+define('PLUGIN_ACTIVITY_VERSION', '3.3.1');
 
 global $CFG_GLPI;
 
